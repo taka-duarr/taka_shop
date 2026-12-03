@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <pattern id="dgrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" stroke="#191917" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="#FFFFFF"/>
+  <rect width="1200" height="800" fill="url(#dgrid)"/>
+  <rect x="44" y="44" width="1112" height="712" stroke="#191917" stroke-opacity="0.25" stroke-dasharray="6 6"/>
+
+  <text x="84" y="96" fill="#191917" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="4">05 // DESIGN WORKSPACE</text>
+  <text x="1116" y="96" text-anchor="end" fill="#191917" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="3">TEAM INVITE · YOUR EMAIL</text>
+
+  <!-- Swiss design artboard with selection handles -->
+  <g transform="translate(140, 156)">
+    <rect width="520" height="480" fill="#F3F3F3" stroke="#191917" stroke-width="1.5"/>
+    <!-- Bezier curve and anchor handles -->
+    <path d="M70 360 C160 120, 340 120, 440 310" stroke="#191917" stroke-width="2.5"/>
+    <line x1="70" y1="360" x2="160" y2="120" stroke="#191917" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+    <line x1="440" y1="310" x2="340" y2="120" stroke="#191917" stroke-opacity="0.4" stroke-dasharray="4 4"/>
+    <circle cx="160" cy="120" r="7" fill="#FFFFFF" stroke="#191917" stroke-width="2"/>
+    <circle cx="340" cy="120" r="7" fill="#FFFFFF" stroke="#191917" stroke-width="2"/>
+    <rect x="63" y="353" width="14" height="14" fill="#191917"/>
+    <rect x="433" y="303" width="14" height="14" fill="#191917"/>
+
+    <!-- Bounding box around 'Aa' specimen -->
+    <rect x="164" y="218" width="192" height="146" stroke="#191917" stroke-dasharray="4 4"/>
+    <rect x="158" y="212" width="12" height="12" fill="#FFFFFF" stroke="#191917" stroke-width="1.5"/>
+    <rect x="350" y="212" width="12" height="12" fill="#FFFFFF" stroke="#191917" stroke-width="1.5"/>
+    <rect x="158" y="358" width="12" height="12" fill="#FFFFFF" stroke="#191917" stroke-width="1.5"/>
+    <rect x="350" y="358" width="12" height="12" fill="#FFFFFF" stroke="#191917" stroke-width="1.5"/>
+    <text x="260" y="322" text-anchor="middle" fill="#191917" font-family="Georgia, serif" font-size="96">Aa</text>
+  </g>
+
+  <!-- Right editorial copy -->
+  <g transform="translate(724, 240)">
+    <text x="0" y="0" fill="#191917" fill-opacity="0.45" font-family="monospace" font-size="13" letter-spacing="3">CREATIVE SUITE</text>
+    <text x="0" y="58" fill="#191917" font-family="Georgia, serif" font-size="56">Canva Pro</text>
+    <text x="0" y="112" fill="#191917" fill-opacity="0.65" font-family="Georgia, serif" font-style="italic" font-size="46">Teams Invite</text>
+
+    <line x1="0" y1="152" x2="360" y2="152" stroke="#191917" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+    <text x="0" y="192" fill="#191917" fill-opacity="0.7" font-family="monospace" font-size="14">• MAGIC RESIZE &amp; BG REMOVER</text>
+    <text x="0" y="224" fill="#191917" fill-opacity="0.7" font-family="monospace" font-size="14">• 100M+ PREMIUM TEMPLATES</text>
+    <text x="0" y="256" fill="#191917" fill-opacity="0.7" font-family="monospace" font-size="14">• AKTIF DI AKUN PRIBADIMU</text>
+  </g>
+</svg>

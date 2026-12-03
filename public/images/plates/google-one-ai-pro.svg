@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <defs>
+    <pattern id="ggrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" stroke="#191917" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="800" fill="#F3F3F3"/>
+  <rect width="1200" height="800" fill="url(#ggrid)"/>
+  <rect x="44" y="44" width="1112" height="712" stroke="#191917" stroke-opacity="0.22" stroke-dasharray="6 6"/>
+
+  <!-- Header metadata -->
+  <text x="84" y="96" fill="#191917" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="4">01 // AI &amp; CLOUD SUITE</text>
+  <text x="1116" y="96" text-anchor="end" fill="#191917" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="3">2 TB + GEMINI ADVANCED</text>
+
+  <!-- Central dark monolith plate -->
+  <rect x="84" y="138" width="1032" height="524" fill="#191917"/>
+
+  <!-- Orbital rings & Gemini 4-point optical star -->
+  <g transform="translate(420, 400)">
+    <circle r="210" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle r="154" stroke="#FFFFFF" stroke-opacity="0.26" stroke-dasharray="6 6"/>
+    <circle r="98" stroke="#FFFFFF" stroke-opacity="0.4"/>
+    <path d="M0 -128 C12 -40 40 -12 128 0 C40 12 12 40 0 128 C-12 40 -40 12 -128 0 C-40 -12 -12 -40 0 -128 Z" fill="#FFFFFF"/>
+    <circle r="16" fill="#191917"/>
+  </g>
+
+  <!-- Right editorial software spec block -->
+  <g transform="translate(710, 232)">
+    <text x="0" y="0" fill="#FFFFFF" fill-opacity="0.45" font-family="monospace" font-size="13" letter-spacing="3">WORKSPACE CLOUD</text>
+    <text x="0" y="54" fill="#FFFFFF" font-family="Georgia, serif" font-size="52">Google One</text>
+    <text x="0" y="108" fill="#FFFFFF" fill-opacity="0.85" font-family="Georgia, serif" font-style="italic" font-size="48">AI Pro · 2 TB</text>
+
+    <line x1="0" y1="146" x2="340" y2="146" stroke="#FFFFFF" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+    <text x="0" y="184" fill="#FFFFFF" fill-opacity="0.7" font-family="monospace" font-size="14">• GEMINI ADVANCED MODEL</text>
+    <text x="0" y="216" fill="#FFFFFF" fill-opacity="0.7" font-family="monospace" font-size="14">• 2,000 GB DRIVE &amp; PHOTOS</text>
+    <text x="0" y="248" fill="#FFFFFF" fill-opacity="0.7" font-family="monospace" font-size="14">• GMAIL &amp; DOCS AI ENGINE</text>
+    <text x="0" y="280" fill="#FFFFFF" fill-opacity="0.7" font-family="monospace" font-size="14">• PRIVATE ACCOUNT · AUTO</text>
+  </g>
+
+  <text x="84" y="714" fill="#191917" fill-opacity="0.5" font-family="monospace" font-size="14" letter-spacing="3">EDITION: PRIVATE VAULT</text>
+  <text x="1116" y="714" text-anchor="end" fill="#191917" fill-opacity="0.5" font-family="monospace" font-size="14" letter-spacing="3">INSTANT DELIVERY 24/7</text>
+</svg>

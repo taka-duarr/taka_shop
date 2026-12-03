@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#F3F3F3"/>
+  <rect x="44" y="44" width="1112" height="712" stroke="#191917" stroke-opacity="0.22" stroke-dasharray="6 6"/>
+
+  <text x="84" y="96" fill="#191917" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="4">04 // HI-FI ACOUSTIC</text>
+  <text x="1116" y="96" text-anchor="end" fill="#191917" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="3">INDIVIDUAL · OFFLINE</text>
+
+  <!-- Minimalist tactile vinyl / concentric soundwave plate -->
+  <g transform="translate(360, 410)">
+    <circle r="244" fill="#191917"/>
+    <circle r="214" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <circle r="184" stroke="#FFFFFF" stroke-opacity="0.18"/>
+    <circle r="154" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <circle r="124" stroke="#FFFFFF" stroke-opacity="0.26"/>
+    <circle r="92" fill="#F3F3F3"/>
+    <!-- 3 acoustic arcs -->
+    <path d="M-46 -18 C-16 -32 18 -32 48 -16" stroke="#191917" stroke-width="6" stroke-linecap="round"/>
+    <path d="M-38 4 C-12 -8 14 -8 40 6" stroke="#191917" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-28 24 C-8 15 10 15 30 25" stroke="#191917" stroke-width="4.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right editorial specs -->
+  <g transform="translate(680, 260)">
+    <text x="0" y="0" fill="#191917" fill-opacity="0.45" font-family="monospace" font-size="13" letter-spacing="3">UNLIMITED AUDIO</text>
+    <text x="0" y="58" fill="#191917" font-family="Georgia, serif" font-size="56">Spotify</text>
+    <text x="0" y="114" fill="#191917" fill-opacity="0.7" font-family="Georgia, serif" font-style="italic" font-size="50">Premium</text>
+
+    <line x1="0" y1="154" x2="390" y2="154" stroke="#191917" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+    <text x="0" y="194" fill="#191917" fill-opacity="0.7" font-family="monospace" font-size="14">320 KBPS VERY HIGH AUDIO</text>
+    <text x="0" y="226" fill="#191917" fill-opacity="0.7" font-family="monospace" font-size="14">ZERO ADS · OFFLINE DOWNLOADS</text>
+    <text x="0" y="258" fill="#191917" fill-opacity="0.7" font-family="monospace" font-size="14">30-DAY FULL REPLACEMENT</text>
+  </g>
+</svg>

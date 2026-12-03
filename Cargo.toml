@@ -10,11 +10,8 @@ publish = false
 name = "app"
 
 [dependencies]
-aes-gcm = "0.10"
-base64 = "0.22"
-laravel-rust = { version = "0.1", features = ["database-postgres", "database-sqlite", "redis"] }
+laravel-rust = { version = "0.1", features = ["database-postgres", "redis"] }
 mimalloc = "0.1"
-rand = "0.8"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 thiserror = "2"

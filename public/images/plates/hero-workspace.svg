@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="1200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1E1C"/>
+      <stop offset="55%" stop-color="#141412"/>
+      <stop offset="100%" stop-color="#252522"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="52%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <rect width="900" height="1200" fill="url(#grid)"/>
+  <rect width="900" height="1200" fill="url(#glow)"/>
+
+  <!-- Architectural frame & crop marks -->
+  <rect x="64" y="64" width="772" height="1072" stroke="#FFFFFF" stroke-opacity="0.22" stroke-dasharray="6 6"/>
+  <path d="M64 112 V64 H112 M836 112 V64 H788 M64 1088 V1136 H112 M836 1088 V1136 H788" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+
+  <!-- Top telemetry header -->
+  <text x="104" y="122" fill="#FFFFFF" fill-opacity="0.55" font-family="monospace" font-size="16" letter-spacing="4">TAKA.VAULT // REV.01</text>
+  <text x="796" y="122" text-anchor="end" fill="#FFFFFF" fill-opacity="0.45" font-family="monospace" font-size="16" letter-spacing="3">AES-256-GCM</text>
+  <line x1="104" y1="146" x2="796" y2="146" stroke="#FFFFFF" stroke-opacity="0.18" stroke-dasharray="4 6"/>
+
+  <!-- Minimalist Software Window / Floating Vault Hardware -->
+  <g transform="translate(135, 220)">
+    <!-- Outer shadow frame -->
+    <rect x="24" y="24" width="630" height="440" stroke="#FFFFFF" stroke-opacity="0.14"/>
+    <!-- Main window -->
+    <rect x="0" y="0" width="630" height="440" fill="#191917" stroke="#FFFFFF" stroke-opacity="0.75" stroke-width="1.5"/>
+    <!-- Window bar -->
+    <line x1="0" y1="48" x2="630" y2="48" stroke="#FFFFFF" stroke-opacity="0.25"/>
+    <circle cx="28" cy="24" r="5" fill="#FFFFFF" fill-opacity="0.7"/>
+    <circle cx="48" cy="24" r="5" stroke="#FFFFFF" stroke-opacity="0.45"/>
+    <circle cx="68" cy="24" r="5" stroke="#FFFFFF" stroke-opacity="0.25"/>
+    <text x="602" y="29" text-anchor="end" fill="#FFFFFF" fill-opacity="0.45" font-family="monospace" font-size="13" letter-spacing="2">INSTANT.DELIVERY</text>
+
+    <!-- Geometric digital subscription cards inside terminal -->
+    <rect x="34" y="82" width="268" height="148" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+    <circle cx="82" cy="134" r="24" stroke="#FFFFFF" stroke-width="1.5"/>
+    <path d="M82 114 L87 129 L102 134 L87 139 L82 154 L77 139 L62 134 L77 129 Z" fill="#FFFFFF"/>
+    <text x="122" y="130" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="600">AI &amp; Cloud</text>
+    <text x="122" y="154" fill="#FFFFFF" fill-opacity="0.55" font-family="monospace" font-size="12">GOOGLE PRO · GPT</text>
+    <line x1="56" y1="194" x2="278" y2="194" stroke="#FFFFFF" stroke-opacity="0.2"/>
+    <text x="56" y="214" fill="#FFFFFF" fill-opacity="0.6" font-family="monospace" font-size="12">STATUS: READY 24/7</text>
+
+    <rect x="328" y="82" width="268" height="148" fill="#FFFFFF" fill-opacity="0.03" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <polygon points="366,120 366,152 394,136" fill="#FFFFFF"/>
+    <text x="414" y="130" fill="#FFFFFF" font-family="sans-serif" font-size="18" font-weight="600">Media &amp; Audio</text>
+    <text x="414" y="154" fill="#FFFFFF" fill-opacity="0.55" font-family="monospace" font-size="12">YT MUSIC · SPOTIFY</text>
+    <line x1="350" y1="194" x2="572" y2="194" stroke="#FFFFFF" stroke-opacity="0.2"/>
+    <text x="350" y="214" fill="#FFFFFF" fill-opacity="0.6" font-family="monospace" font-size="12">WARRANTY: FULL</text>
+
+    <!-- Encrypted key bar -->
+    <rect x="34" y="256" width="562" height="146" fill="#FFFFFF" fill-opacity="0.96"/>
+    <text x="60" y="294" fill="#191917" fill-opacity="0.5" font-family="monospace" font-size="12" letter-spacing="3">DECRYPTED VAULT PAYLOAD</text>
+    <text x="60" y="332" fill="#191917" font-family="monospace" font-size="20" font-weight="700">key://9f4c-82ae-vault-active</text>
+    <line x1="60" y1="354" x2="570" y2="354" stroke="#191917" stroke-opacity="0.2" stroke-dasharray="4 4"/>
+    <text x="60" y="382" fill="#191917" fill-opacity="0.7" font-family="monospace" font-size="13">ATOMIC LOCK: VERIFIED</text>
+    <text x="570" y="382" text-anchor="end" fill="#191917" font-family="monospace" font-size="13" font-weight="700">[0.04s]</text>
+  </g>
+
+  <!-- Abstract monochrome optical waves at lower third -->
+  <g stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.2">
+    <circle cx="450" cy="910" r="190"/>
+    <circle cx="450" cy="910" r="142" stroke-dasharray="5 7">
+      <animateTransform attributeName="transform" type="rotate" from="0 450 910" to="360 450 910" dur="36s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="450" cy="910" r="94">
+      <animate attributeName="r" values="90;98;90" dur="6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="450" cy="910" r="46" fill="#FFFFFF" fill-opacity="0.08"/>
+    <line x1="160" y1="910" x2="740" y2="910" stroke-dasharray="4 6"/>
+    <line x1="450" y1="710" x2="450" y2="1100" stroke-dasharray="4 6"/>
+  </g>
+
+  <!-- Center rotated diamond emblem -->
+  <rect x="434" y="894" width="32" height="32" transform="rotate(45 450 910)" fill="#191917" stroke="#FFFFFF" stroke-width="2">
+    <animateTransform attributeName="transform" type="rotate" from="45 450 910" to="405 450 910" dur="24s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Bottom metadata -->
+  <text x="104" y="1094" fill="#FFFFFF" fill-opacity="0.5" font-family="monospace" font-size="14" letter-spacing="3">SOFTWARE &amp; SUBSCRIPTIONS</text>
+  <text x="796" y="1094" text-anchor="end" fill="#FFFFFF" fill-opacity="0.5" font-family="monospace" font-size="14" letter-spacing="3">01 / 01</text>
+</svg>

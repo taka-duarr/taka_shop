@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
+  <rect width="1200" height="800" fill="#151513"/>
+  <rect x="44" y="44" width="1112" height="712" stroke="#FFFFFF" stroke-opacity="0.22" stroke-dasharray="6 6"/>
+
+  <text x="84" y="96" fill="#FFFFFF" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="4">06 // CINEMA STREAMING</text>
+  <text x="1116" y="96" text-anchor="end" fill="#FFFFFF" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="3">ULTRA HD 4K · DOLBY ATMOS</text>
+
+  <!-- Anamorphic cinema viewfinder frame -->
+  <g transform="translate(100, 160)">
+    <rect width="1000" height="440" fill="#1F1F1C" stroke="#FFFFFF" stroke-opacity="0.45"/>
+    <!-- Letterbox bars -->
+    <rect x="0" y="0" width="1000" height="48" fill="#0E0E0D"/>
+    <rect x="0" y="392" width="1000" height="48" fill="#0E0E0D"/>
+
+    <!-- Rule of thirds hairlines -->
+    <line x1="333" y1="48" x2="333" y2="392" stroke="#FFFFFF" stroke-opacity="0.1" stroke-dasharray="4 6"/>
+    <line x1="666" y1="48" x2="666" y2="392" stroke="#FFFFFF" stroke-opacity="0.1" stroke-dasharray="4 6"/>
+    <line x1="0" y1="220" x2="1000" y2="220" stroke="#FFFFFF" stroke-opacity="0.1" stroke-dasharray="4 6"/>
+
+    <!-- Center 4K lens + title -->
+    <circle cx="500" cy="220" r="132" stroke="#FFFFFF" stroke-opacity="0.2"/>
+    <circle cx="500" cy="220" r="96" stroke="#FFFFFF" stroke-opacity="0.35" stroke-dasharray="6 6"/>
+    <text x="500" y="216" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="68" letter-spacing="2">Netflix 4K</text>
+    <text x="500" y="256" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.65" font-family="monospace" font-size="15" letter-spacing="6">1 PROFILE · PRIVATE PIN</text>
+
+    <!-- Viewfinder corner ticks -->
+    <path d="M36 96 V72 H68 M964 96 V72 H932 M36 344 V368 H68 M964 344 V368 H932" stroke="#FFFFFF" stroke-width="2"/>
+  </g>
+
+  <!-- 4-digit PIN motif -->
+  <g transform="translate(84, 654)">
+    <text x="0" y="30" fill="#FFFFFF" fill-opacity="0.55" font-family="monospace" font-size="14" letter-spacing="3">PROFILE LOCK:</text>
+    <rect x="164" y="6" width="34" height="34" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <circle cx="181" cy="23" r="4" fill="#FFFFFF"/>
+    <rect x="208" y="6" width="34" height="34" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <circle cx="225" cy="23" r="4" fill="#FFFFFF"/>
+    <rect x="252" y="6" width="34" height="34" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <circle cx="269" cy="23" r="4" fill="#FFFFFF"/>
+    <rect x="296" y="6" width="34" height="34" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <circle cx="313" cy="23" r="4" fill="#FFFFFF"/>
+
+    <text x="1032" y="30" text-anchor="end" fill="#FFFFFF" fill-opacity="0.55" font-family="monospace" font-size="14" letter-spacing="3">HDR10 · INSTANT AUTO-DELIVERY</text>
+  </g>
+</svg>

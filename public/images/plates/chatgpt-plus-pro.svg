@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <pattern id="cgrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" stroke="#191917" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1200" fill="#ECECE9"/>
+  <rect width="900" height="1200" fill="url(#cgrid)"/>
+  <rect x="56" y="56" width="788" height="1088" stroke="#191917" stroke-opacity="0.24" stroke-dasharray="6 6"/>
+
+  <text x="96" y="114" fill="#191917" fill-opacity="0.55" font-family="monospace" font-size="15" letter-spacing="4">03 // GENERATIVE AI</text>
+  <text x="804" y="114" text-anchor="end" fill="#191917" fill-opacity="0.55" font-family="monospace" font-size="15" letter-spacing="3">FLAGSHIP REASONING</text>
+
+  <!-- Geometric 6-petal neural knot in center -->
+  <g transform="translate(450, 490)" stroke="#191917" stroke-width="2">
+    <circle r="248" stroke-opacity="0.16"/>
+    <circle r="196" stroke-opacity="0.28" stroke-dasharray="6 6"/>
+    <g fill="#191917" fill-opacity="0.06">
+      <ellipse rx="68" ry="152" transform="rotate(0)"/>
+      <ellipse rx="68" ry="152" transform="rotate(60)"/>
+      <ellipse rx="68" ry="152" transform="rotate(120)"/>
+    </g>
+    <circle r="44" fill="#191917"/>
+    <circle r="14" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Monochrome prompt console box -->
+  <g transform="translate(96, 810)">
+    <rect width="708" height="256" fill="#191917"/>
+    <text x="36" y="48" fill="#FFFFFF" fill-opacity="0.45" font-family="monospace" font-size="13" letter-spacing="3">PROMPT // SESSION ACTIVE</text>
+    <line x1="36" y1="68" x2="672" y2="68" stroke="#FFFFFF" stroke-opacity="0.2" stroke-dasharray="4 4"/>
+    <text x="36" y="124" fill="#FFFFFF" font-family="Georgia, serif" font-size="48">ChatGPT</text>
+    <text x="248" y="124" fill="#FFFFFF" fill-opacity="0.7" font-family="Georgia, serif" font-style="italic" font-size="48">Plus</text>
+    <text x="36" y="176" fill="#FFFFFF" fill-opacity="0.65" font-family="monospace" font-size="15">&gt; Deep Research · Code Interpreter · Vision</text>
+    <text x="36" y="212" fill="#FFFFFF" fill-opacity="0.5" font-family="monospace" font-size="14">&gt; SHARING STABIL &amp; PRIVATE FULL ACCESS</text>
+  </g>
+</svg>

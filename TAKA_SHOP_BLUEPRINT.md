@@ -123,7 +123,7 @@ Karena **Laravel Rust** dibangun *batteries-included* di atas **Axum & Tokio**, 
 
 ### Fase 1: MVP (Target Rilis Pertama)
 * Setup proyek **Laravel Rust** + **Inertia.js (React + TypeScript + Tailwind + shadcn/ui)** + PostgreSQL.
-* Fitur katalog produk, guest checkout, dan integrasi 1 payment gateway (QRIS via REST API).
+* Fitur katalog produk, autentikasi member, keranjang & checkout, dan integrasi payment gateway (QRIS).
 * **Digital Vault** (enkripsi AES-256-GCM + atomic lock stok) & auto-delivery ke halaman invoice (real-time via **Broadcasting**) + **Mail**.
 * Admin panel dasar di Inertia (CRUD produk, bulk import stok, kelola order).
 

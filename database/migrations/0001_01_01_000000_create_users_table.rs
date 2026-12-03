@@ -6,6 +6,9 @@ pub async fn migrate(tx: &mut AnyTransaction<'_>) -> laravel::Result<()> {
             table.id();
             table.string("name");
             table.string("email").unique();
+            table.string("whatsapp").length(32).nullable();
+            table.string("role").length(32).default("customer");
+            table.big_integer("balance").default(0);
             table.timestamp("email_verified_at").nullable();
             table.string("password");
             table.remember_token();

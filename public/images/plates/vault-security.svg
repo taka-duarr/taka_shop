@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" fill="none">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1200" fill="#111110"/>
+  <rect width="900" height="1200" fill="url(#dots)"/>
+
+  <rect x="64" y="64" width="772" height="1072" stroke="#FFFFFF" stroke-opacity="0.22" stroke-dasharray="6 6"/>
+
+  <text x="104" y="122" fill="#FFFFFF" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="4">CRYPTOGRAPHIC VAULT</text>
+  <text x="796" y="122" text-anchor="end" fill="#FFFFFF" fill-opacity="0.5" font-family="monospace" font-size="15" letter-spacing="3">FOR UPDATE SKIP LOCKED</text>
+
+  <!-- Large architectural lock & concentric rings -->
+  <g transform="translate(450, 520)">
+    <circle r="290" stroke="#FFFFFF" stroke-opacity="0.16"/>
+    <circle r="235" stroke="#FFFFFF" stroke-opacity="0.3" stroke-dasharray="8 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="42s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="175" stroke="#FFFFFF" stroke-opacity="0.45">
+      <animate attributeName="r" values="170;180;170" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="118" fill="#191917" stroke="#FFFFFF" stroke-width="2"/>
+
+    <!-- Minimalist geometric padlock -->
+    <path d="M-38 -16 V-44 C-38 -66 -21 -82 0 -82 C21 -82 38 -66 38 -44 V-16" stroke="#FFFFFF" stroke-width="4"/>
+    <rect x="-56" y="-16" width="112" height="86" fill="#FFFFFF"/>
+    <circle cx="0" cy="22" r="10" fill="#191917"/>
+    <rect x="-4" y="26" width="8" height="22" fill="#191917"/>
+
+    <!-- Crosshair ticks -->
+    <line x1="-330" y1="0" x2="-290" y2="0" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <line x1="290" y1="0" x2="330" y2="0" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <line x1="0" y1="-330" x2="0" y2="-290" stroke="#FFFFFF" stroke-opacity="0.5"/>
+    <line x1="0" y1="290" x2="0" y2="330" stroke="#FFFFFF" stroke-opacity="0.5"/>
+  </g>
+
+  <!-- Cipher ledger at bottom -->
+  <g transform="translate(110, 880)">
+    <line x1="0" y1="0" x2="680" y2="0" stroke="#FFFFFF" stroke-opacity="0.25" stroke-dasharray="5 5"/>
+    <text x="0" y="42" fill="#FFFFFF" fill-opacity="0.45" font-family="monospace" font-size="14" letter-spacing="3">CIPHER SUITE</text>
+    <text x="680" y="42" text-anchor="end" fill="#FFFFFF" font-family="monospace" font-size="16">AES-256-GCM / AUTHENTICATED</text>
+
+    <line x1="0" y1="68" x2="680" y2="68" stroke="#FFFFFF" stroke-opacity="0.18" stroke-dasharray="5 5"/>
+    <text x="0" y="108" fill="#FFFFFF" fill-opacity="0.45" font-family="monospace" font-size="14" letter-spacing="3">RESERVATION WINDOW</text>
+    <text x="680" y="108" text-anchor="end" fill="#FFFFFF" font-family="monospace" font-size="16">15 MINUTES · ATOMIC</text>
+
+    <line x1="0" y1="134" x2="680" y2="134" stroke="#FFFFFF" stroke-opacity="0.18" stroke-dasharray="5 5"/>
+    <text x="0" y="174" fill="#FFFFFF" fill-opacity="0.45" font-family="monospace" font-size="14" letter-spacing="3">DELIVERY MODE</text>
+    <text x="680" y="174" text-anchor="end" fill="#FFFFFF" font-family="monospace" font-size="16">ZERO-TOUCH INSTANT</text>
+  </g>
+</svg>

@@ -1,1 +1,11 @@
+pub mod admin;
+pub mod admin_product_variants;
+pub mod admin_products;
+pub mod auth;
+pub mod cart;
+pub mod checkout;
+pub mod dashboard;
+pub mod orders;
+pub mod storefront;
+pub mod warranty_claims;
 pub mod welcome;
